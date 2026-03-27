@@ -20,8 +20,6 @@ An async IRC poll bot written in Python with no external dependencies.
 - Empty custom options are removed when all voters leave them
 - 10 minute cooldown between new polls
 - 3 second per-user command cooldown
-- Nicks and messages containing "pizza" are ignored
-- IRC formatting (colors, bold, underline, italic) allowed in questions and answers
+- IRC formatting allowed in questions and answers
 - Unicode is blocked, only ASCII + emojis allowed
 - Poll questions max 100 chars, options max 20 chars
-- Auto-reconnect on disconnect
