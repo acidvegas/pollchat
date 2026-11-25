@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# PollChat IRC Bot - Developed by acidvegas (https://git.supernets.org/acidvegas/pollchat)
+# PollChat IRC Bot - Developed by acidvegas (https://github.com/acidvegas/pollchat)
 
 import asyncio
 import random
@@ -12,7 +12,7 @@ PORT    = 6697
 SSL     = True
 NICK    = 'POLLS'
 USER    = 'poll'
-REAL    = 'https://git.supernets.org/acidvegas/pollchat'
+REAL    = 'https://github.com/acidvegas/pollchat'
 CHANNEL = '#superbowl'
 NICKSERV = 'changeme'
 
